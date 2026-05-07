@@ -1,0 +1,306 @@
+<iframe srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;Instrucciones de Evaluación — Clase 12 | Escucha activa y empatía&lt;/title&gt;
+&lt;link href=&quot;https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&amp;family=Montserrat:wght@300;400;500;600;700&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+&lt;style&gt;
+:root{
+  --azul:#0F2747;--azul2:#1a3a6b;--dorado:#C9A34E;--dorado2:#e0c06a;
+  --marfil:#F7F2E8;--gris:#4B5563;--gris2:#6B7280;--fondo:#f5f1eb;
+  --card:#ffffff;--verde:#2D6A4F;--rojo:#C0392B;--naranja:#C97D2E;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:&#x27;Montserrat&#x27;,sans-serif;background:var(--fondo);color:var(--gris);min-height:100vh;font-size:16px;line-height:1.75;}
+
+/* HEADER */
+.header{background:var(--azul);position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(15,39,71,.3);}
+.header-inner{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:14px 24px;}
+.h-logo{height:38px;width:auto;background:#fff;border-radius:6px;padding:4px 8px;}
+.h-info{flex:1;}
+.h-tag{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--dorado);font-weight:700;margin-bottom:2px;}
+.h-title{font-family:&#x27;Cormorant Garamond&#x27;,serif;font-size:20px;font-weight:700;color:var(--marfil);line-height:1.2;}
+.h-badge{background:rgba(201,163,78,.15);border:1px solid rgba(201,163,78,.4);color:var(--dorado);font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 16px;border-radius:100px;white-space:nowrap;}
+.gold-bar{height:3px;background:linear-gradient(90deg,var(--dorado),var(--dorado2),var(--dorado));width:100%;}
+
+/* MAIN */
+.main{max-width:860px;margin:0 auto;padding:32px 20px 60px;}
+
+/* INTRO */
+.intro-card{background:var(--azul);border-radius:14px;padding:28px 32px;margin-bottom:28px;position:relative;overflow:hidden;}
+.intro-card::after{content:&#x27;&#x27;;position:absolute;top:-30px;right:-30px;width:180px;height:180px;border-radius:50%;background:rgba(201,163,78,.06);}
+.intro-tag{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--dorado);font-weight:700;margin-bottom:10px;}
+.intro-title{font-family:&#x27;Cormorant Garamond&#x27;,serif;font-size:clamp(26px,4.5vw,36px);font-weight:700;color:var(--marfil);line-height:1.25;margin-bottom:12px;}
+.intro-title span{color:var(--dorado);}
+.intro-desc{font-size:15.5px;line-height:1.75;color:rgba(247,242,232,.82);}
+.intro-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;}
+.i-pill{background:rgba(201,163,78,.12);border:1px solid rgba(201,163,78,.3);color:var(--dorado);font-size:13px;font-weight:600;padding:5px 14px;border-radius:100px;letter-spacing:.5px;}
+
+/* SECTION LABEL */
+.section-lbl{display:flex;align-items:center;gap:12px;margin-bottom:16px;margin-top:36px;}
+.section-lbl .line{flex:1;height:1px;background:rgba(201,163,78,.25);}
+.section-lbl span{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--dorado);font-weight:700;white-space:nowrap;}
+
+/* CARD */
+.card{background:var(--card);border-radius:12px;border:1px solid rgba(201,163,78,.15);padding:22px 24px;margin-bottom:16px;}
+.card:hover{box-shadow:0 4px 20px rgba(15,39,71,.06);}
+.card-icon{font-size:28px;margin-bottom:10px;}
+.card-title{font-family:&#x27;Cormorant Garamond&#x27;,serif;font-size:22px;font-weight:700;color:var(--azul);margin-bottom:8px;}
+.card-body{font-size:15px;line-height:1.75;color:var(--gris);}
+.card-body strong{color:var(--azul);}
+
+/* STEPS */
+.step{display:flex;gap:16px;margin-bottom:18px;}
+.step-num{display:flex;align-items:center;justify-content:center;width:36px;height:36px;min-width:36px;border-radius:50%;background:var(--azul);color:#fff;font-size:15px;font-weight:700;margin-top:2px;}
+.step-content{flex:1;}
+.step-title{font-weight:700;color:var(--azul);font-size:15.5px;margin-bottom:4px;}
+.step-desc{font-size:14.5px;color:var(--gris);line-height:1.65;}
+
+/* DESGLOSE PUNTAJE */
+.score-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;}
+.score-item{background:rgba(15,39,71,.03);border-radius:10px;padding:16px;border:1px solid rgba(201,163,78,.1);text-align:center;}
+.score-big{font-family:&#x27;Cormorant Garamond&#x27;,serif;font-size:36px;font-weight:700;color:var(--dorado);}
+.score-label{font-size:13px;color:var(--gris2);margin-top:2px;}
+.score-detail{font-size:14px;color:var(--gris);margin-top:6px;line-height:1.5;}
+
+/* RÚBRICA */
+.rubrica{margin-top:14px;}
+.rub-row{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid rgba(201,163,78,.1);}
+.rub-row:last-child{border-bottom:none;}
+.rub-circle{width:34px;height:34px;min-width:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:15px;margin-top:2px;}
+.rub-5{background:var(--azul);}
+.rub-4{background:var(--verde);}
+.rub-3{background:var(--dorado);}
+.rub-2{background:var(--naranja);}
+.rub-1{background:var(--rojo);}
+.rub-0{background:var(--gris);}
+.rub-text{flex:1;font-size:14px;line-height:1.6;color:var(--gris);}
+.rub-text strong{color:var(--azul);}
+
+/* TIPS */
+.tip-card{background:linear-gradient(135deg,rgba(15,39,71,.04),rgba(201,163,78,.06));border:1.5px solid rgba(201,163,78,.3);border-radius:12px;padding:22px 24px;margin-bottom:16px;}
+.tip-icon{font-size:24px;margin-bottom:8px;}
+.tip-title{font-family:&#x27;Cormorant Garamond&#x27;,serif;font-size:20px;font-weight:700;color:var(--azul);margin-bottom:8px;}
+.tip-body{font-size:14.5px;color:var(--gris);line-height:1.7;}
+
+/* CASO PRÁCTICO HIGHLIGHT */
+.caso-box{background:var(--azul);border-radius:12px;padding:22px 26px;margin-top:14px;margin-bottom:4px;}
+.caso-tag{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--dorado);font-weight:700;margin-bottom:8px;}
+.caso-situacion{font-size:15px;color:rgba(247,242,232,.85);line-height:1.75;margin-bottom:14px;}
+.caso-pregunta{background:rgba(201,163,78,.1);border-left:3px solid var(--dorado);border-radius:6px;padding:14px 18px;font-size:14.5px;color:rgba(247,242,232,.9);line-height:1.7;}
+.caso-pregunta strong{color:var(--dorado);}
+
+/* FOOTER NOTE */
+.footer-note{text-align:center;font-size:13px;color:var(--gris2);margin-top:36px;padding-top:20px;border-top:1px solid rgba(201,163,78,.15);}
+.footer-note strong{color:var(--dorado);}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+  body{font-size:15px;}
+  .header-inner{padding:12px 16px;gap:12px;}
+  .h-badge{display:none;}
+  .main{padding:20px 14px 50px;}
+  .intro-card,.card,.tip-card{padding:18px 16px;}
+  .score-grid{grid-template-columns:1fr;}
+}
+&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+&lt;!-- HEADER --&gt;
+&lt;div class=&quot;header&quot;&gt;
+  &lt;div class=&quot;header-inner&quot;&gt;
+    &lt;img class=&quot;h-logo&quot; id=&quot;hLogo&quot; src=&quot;&quot; alt=&quot;Extraordinarios&quot;&gt;
+    &lt;div class=&quot;h-info&quot;&gt;
+      &lt;div class=&quot;h-tag&quot;&gt;Nivel 1 · Fundamentos Personales · Clase 12&lt;/div&gt;
+      &lt;div class=&quot;h-title&quot;&gt;Escucha activa y empatía&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;h-badge&quot;&gt;Evaluación&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;gold-bar&quot;&gt;&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class=&quot;main&quot;&gt;
+
+  &lt;!-- INTRO --&gt;
+  &lt;div class=&quot;intro-card&quot;&gt;
+    &lt;div class=&quot;intro-tag&quot;&gt;Instrucciones de evaluación&lt;/div&gt;
+    &lt;h1 class=&quot;intro-title&quot;&gt;Evaluación con &lt;span&gt;punteo&lt;/span&gt;&lt;/h1&gt;
+    &lt;p class=&quot;intro-desc&quot;&gt;Esta evaluación mide tu comprensión sobre la escucha activa y la empatía como habilidades clave para mejorar tus relaciones. Escuchar bien no es quedarte callado — es entender antes de responder, y la empatía es tratar con respeto lo que el otro vive. Tiene dos partes: selección múltiple y un caso práctico abierto. Lee con atención antes de responder.&lt;/p&gt;
+    &lt;div class=&quot;intro-pills&quot;&gt;
+      &lt;span class=&quot;i-pill&quot;&gt;📝 5 preguntas · 1 pt c/u&lt;/span&gt;
+      &lt;span class=&quot;i-pill&quot;&gt;📋 1 caso práctico · 2 pts&lt;/span&gt;
+      &lt;span class=&quot;i-pill&quot;&gt;🏆 Total: 7 puntos&lt;/span&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- PARTE 1: SELECCIÓN MÚLTIPLE --&gt;
+  &lt;div class=&quot;section-lbl&quot;&gt;&lt;div class=&quot;line&quot;&gt;&lt;/div&gt;&lt;span&gt;Parte 1 — Selección múltiple&lt;/span&gt;&lt;div class=&quot;line&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;div class=&quot;card-icon&quot;&gt;📝&lt;/div&gt;
+    &lt;div class=&quot;card-title&quot;&gt;5 preguntas · 1 punto cada una&lt;/div&gt;
+    &lt;div class=&quot;card-body&quot;&gt;
+      &lt;p style=&quot;margin-bottom:14px;&quot;&gt;Cada pregunta tiene 4 opciones y solo &lt;strong&gt;una respuesta correcta&lt;/strong&gt;. No hay penalización por respuesta incorrecta. Las preguntas evalúan:&lt;/p&gt;
+
+      &lt;div class=&quot;step&quot;&gt;
+        &lt;div class=&quot;step-num&quot;&gt;1&lt;/div&gt;
+        &lt;div class=&quot;step-content&quot;&gt;
+          &lt;div class=&quot;step-title&quot;&gt;Qué significa escuchar bien&lt;/div&gt;
+          &lt;div class=&quot;step-desc&quot;&gt;¿Qué describe mejor escuchar bien? No es quedarte callado sin prestar atención ni esperar tu turno — es entender mejor antes de responder.&lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;step&quot;&gt;
+        &lt;div class=&quot;step-num&quot;&gt;2&lt;/div&gt;
+        &lt;div class=&quot;step-content&quot;&gt;
+          &lt;div class=&quot;step-title&quot;&gt;Lo que arruina la escucha&lt;/div&gt;
+          &lt;div class=&quot;step-desc&quot;&gt;¿Qué suele arruinar la escucha? Escuchar para defenderte o contestar, en vez de comprender, rompe la conexión real con el otro.&lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;step&quot;&gt;
+        &lt;div class=&quot;step-num&quot;&gt;3&lt;/div&gt;
+        &lt;div class=&quot;step-content&quot;&gt;
+          &lt;div class=&quot;step-title&quot;&gt;Empatía bien entendida&lt;/div&gt;
+          &lt;div class=&quot;step-desc&quot;&gt;¿Qué idea resume mejor la empatía? No es sentir exactamente lo mismo ni cargar con todo — es reconocer con respeto lo que el otro está viviendo.&lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;step&quot;&gt;
+        &lt;div class=&quot;step-num&quot;&gt;4&lt;/div&gt;
+        &lt;div class=&quot;step-content&quot;&gt;
+          &lt;div class=&quot;step-title&quot;&gt;S–M–R–P–A: herramienta para escuchar mejor&lt;/div&gt;
+          &lt;div class=&quot;step-desc&quot;&gt;¿Qué parte de Silencia – Mira – Refleja – Pregunta – Acuerda ayuda a devolver lo que entendiste? Reflejar confirma si comprendiste bien antes de responder.&lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;step&quot;&gt;
+        &lt;div class=&quot;step-num&quot;&gt;5&lt;/div&gt;
+        &lt;div class=&quot;step-content&quot;&gt;
+          &lt;div class=&quot;step-title&quot;&gt;Escucha activa y empatía en acción&lt;/div&gt;
+          &lt;div class=&quot;step-desc&quot;&gt;¿Cuál frase muestra mejor escucha activa y empatía? Una respuesta con atención, claridad y respeto por lo que el otro vivió.&lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- PARTE 2: CASO PRÁCTICO --&gt;
+  &lt;div class=&quot;section-lbl&quot;&gt;&lt;div class=&quot;line&quot;&gt;&lt;/div&gt;&lt;span&gt;Parte 2 — Caso práctico abierto&lt;/span&gt;&lt;div class=&quot;line&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;div class=&quot;card-icon&quot;&gt;📋&lt;/div&gt;
+    &lt;div class=&quot;card-title&quot;&gt;1 caso práctico · 2 puntos&lt;/div&gt;
+    &lt;div class=&quot;card-body&quot;&gt;
+      &lt;p&gt;Lee la situación con atención y responde en &lt;strong&gt;4 a 6 líneas&lt;/strong&gt;. Tu respuesta debe incluir los tres elementos que se piden.&lt;/p&gt;
+
+      &lt;div class=&quot;caso-box&quot;&gt;
+        &lt;div class=&quot;caso-tag&quot;&gt;Situación&lt;/div&gt;
+        &lt;div class=&quot;caso-situacion&quot;&gt;Alguien te cuenta algo que le dolió mucho, pero tú no lo habías visto tan grave. Tu impulso es decirle &quot;no exageres&quot; o defenderte rápido.&lt;/div&gt;
+        &lt;div class=&quot;caso-pregunta&quot;&gt;
+          &lt;strong&gt;Pregunta:&lt;/strong&gt; En 4–6 líneas, explica:&lt;br&gt;
+          • qué tendrías que frenar en ti para escuchar mejor,&lt;br&gt;
+          • cómo usarías &lt;strong&gt;S–M–R–P–A&lt;/strong&gt; (Silencia – Mira – Refleja – Pregunta – Acuerda),&lt;br&gt;
+          • y qué respuesta mostraría escucha activa y empatía sin rendirte ni minimizar.
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- TIPS --&gt;
+  &lt;div class=&quot;tip-card&quot;&gt;
+    &lt;div class=&quot;tip-icon&quot;&gt;💡&lt;/div&gt;
+    &lt;div class=&quot;tip-title&quot;&gt;Consejos para una buena respuesta&lt;/div&gt;
+    &lt;div class=&quot;tip-body&quot;&gt;
+      &lt;strong&gt;Identifica tu impulso con honestidad:&lt;/strong&gt; no digas solo &quot;escucharía mejor&quot; — nombra qué necesitas frenar: ¿defenderte? ¿minimizar? ¿querer resolver todo rápido? Entre más específico, mejor.&lt;br&gt;&lt;br&gt;
+      &lt;strong&gt;Aplica S–M–R–P–A con claridad:&lt;/strong&gt; muestra que entiendes la herramienta. Ejemplo de Refleja: &quot;Entonces, lo que más te molestó fue que no te avisé.&quot; Ejemplo de Pregunta: &quot;¿Lo que necesitas ahorita es que te escuche, que te dé ideas o que aclare algo?&quot;&lt;br&gt;&lt;br&gt;
+      &lt;strong&gt;Distingue empatía de rendirte:&lt;/strong&gt; escuchar bien y validar no es darle la razón en todo. Es poder decir &quot;Entiendo que eso te pegó fuerte&quot; sin perderte tú ni minimizar lo que el otro siente.&lt;br&gt;&lt;br&gt;
+      &lt;strong&gt;Extensión:&lt;/strong&gt; respeta las 4–6 líneas. Ni tan corto que quede incompleto, ni tan largo que pierdas claridad.
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- DESGLOSE PUNTAJE --&gt;
+  &lt;div class=&quot;section-lbl&quot;&gt;&lt;div class=&quot;line&quot;&gt;&lt;/div&gt;&lt;span&gt;Desglose de puntaje&lt;/span&gt;&lt;div class=&quot;line&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;div class=&quot;card-icon&quot;&gt;🏆&lt;/div&gt;
+    &lt;div class=&quot;card-title&quot;&gt;Distribución del puntaje total: 7 puntos&lt;/div&gt;
+    &lt;div class=&quot;score-grid&quot;&gt;
+      &lt;div class=&quot;score-item&quot;&gt;
+        &lt;div class=&quot;score-big&quot;&gt;5&lt;/div&gt;
+        &lt;div class=&quot;score-label&quot;&gt;Selección múltiple&lt;/div&gt;
+        &lt;div class=&quot;score-detail&quot;&gt;5 preguntas × 1 pt&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;score-item&quot;&gt;
+        &lt;div class=&quot;score-big&quot;&gt;2&lt;/div&gt;
+        &lt;div class=&quot;score-label&quot;&gt;Caso práctico&lt;/div&gt;
+        &lt;div class=&quot;score-detail&quot;&gt;Rúbrica 0–5 → escala a 2 pts&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- RÚBRICA --&gt;
+  &lt;div class=&quot;section-lbl&quot;&gt;&lt;div class=&quot;line&quot;&gt;&lt;/div&gt;&lt;span&gt;Rúbrica del caso práctico&lt;/span&gt;&lt;div class=&quot;line&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+
+  &lt;div class=&quot;card&quot;&gt;
+    &lt;div class=&quot;card-icon&quot;&gt;📊&lt;/div&gt;
+    &lt;div class=&quot;card-title&quot;&gt;Escala de evaluación (0–5)&lt;/div&gt;
+    &lt;div class=&quot;rubrica&quot;&gt;
+
+      &lt;div class=&quot;rub-row&quot;&gt;
+        &lt;div class=&quot;rub-circle rub-5&quot;&gt;5&lt;/div&gt;
+        &lt;div class=&quot;rub-text&quot;&gt;&lt;strong&gt;Excelente:&lt;/strong&gt; Identifica bien su impulso, aplica la herramienta con claridad y formula una respuesta respetuosa y empática.&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;rub-row&quot;&gt;
+        &lt;div class=&quot;rub-circle rub-4&quot;&gt;4&lt;/div&gt;
+        &lt;div class=&quot;rub-text&quot;&gt;&lt;strong&gt;Muy bien logrado:&lt;/strong&gt; Bien logrado; falta precisión en una parte.&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;rub-row&quot;&gt;
+        &lt;div class=&quot;rub-circle rub-3&quot;&gt;3&lt;/div&gt;
+        &lt;div class=&quot;rub-text&quot;&gt;&lt;strong&gt;En proceso:&lt;/strong&gt; Intención correcta pero respuesta general.&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;rub-row&quot;&gt;
+        &lt;div class=&quot;rub-circle rub-2&quot;&gt;2&lt;/div&gt;
+        &lt;div class=&quot;rub-text&quot;&gt;&lt;strong&gt;Necesita mejorar:&lt;/strong&gt; Reconoce que debe escuchar mejor, pero no aterriza cómo hacerlo.&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;rub-row&quot;&gt;
+        &lt;div class=&quot;rub-circle rub-1&quot;&gt;1&lt;/div&gt;
+        &lt;div class=&quot;rub-text&quot;&gt;&lt;strong&gt;Solo defensa:&lt;/strong&gt; Se queda en defensa, minimización o confusión.&lt;/div&gt;
+      &lt;/div&gt;
+
+      &lt;div class=&quot;rub-row&quot;&gt;
+        &lt;div class=&quot;rub-circle rub-0&quot;&gt;0&lt;/div&gt;
+        &lt;div class=&quot;rub-text&quot;&gt;&lt;strong&gt;Sin respuesta:&lt;/strong&gt; No escribió nada relevante.&lt;/div&gt;
+      &lt;/div&gt;
+
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;!-- NOTA FINAL --&gt;
+  &lt;div class=&quot;tip-card&quot;&gt;
+    &lt;div class=&quot;tip-icon&quot;&gt;🎯&lt;/div&gt;
+    &lt;div class=&quot;tip-title&quot;&gt;Recuerda&lt;/div&gt;
+    &lt;div class=&quot;tip-body&quot;&gt;
+      Escuchar bien no es quedarte callado mientras el otro habla. &lt;strong&gt;Es entender mejor antes de responder.&lt;/strong&gt; S–M–R–P–A (Silencia – Mira – Refleja – Pregunta – Acuerda) te ayuda a escuchar con más claridad y menos impulso. Y la empatía no es rendirte ni absorberlo todo — es tratar con respeto lo que el otro está viviendo. Muchas personas no necesitan que las rescates; necesitan que las escuches con verdad, calma y respeto.
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;footer-note&quot;&gt;
+    &lt;strong&gt;Liderazgo Extraordinarios&lt;/strong&gt; · Nivel 1: Fundamentos Personales · Clase 12&lt;br&gt;
+    Curso dirigido por Ing. Eduardo Montano
+  &lt;/div&gt;
+
+&lt;/div&gt;
+
+&lt;script&gt;
+var LOGO_B64 = &#x27;/9j/4AAQSkZJRgABAgAAAQABAAD/wAARCAQMBAwDACIAAREBAhEB/9sAQwAIBgYHBgUIBwcHCQkICgwUDQwLCwwZEhMPFB0aHx4dGhwcICQuJyAiLCMcHCg3KSwwMTQ0NB8nOT04MjwuMzQy/9sAQwEJCQkMCwwYDQ0YMiEcITIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIy/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMAAAERAhEAPwD36iiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBaKKKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAWiiigBKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFooooASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBaKKKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAWiiigBKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFooooASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBaKKKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAWiiigBKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFooooASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBaKKKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAWiiigBKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFooooASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBaKKKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAWiiigBKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFooooASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBaKKKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAWiiigBKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFooooASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKqSXsEV5Hbu2JJOh7Z7D6nB/L6VbqVJO6TCzCiiiqAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAWiiigBKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACopplhiZ26AdPWpKxNUud8vlqflU/meh/w/OubFYhUKTm/6ZdODnKxzviq4kW3guFYrIt0GDDqG2tgj6YGK67SNRj1TTYrtMAsMOoP3WHUf57VxHinjTIP+vlf/AEF6b4S1c6fqIt5Gxb3BCnJ4Vux/HofqPSvCy7FyjUvN/E9fU7qtHmhpuj0miiivpjzgooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBaKKKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAoooJAGSeKAKt7cfZ4CQfnbge3v+FYDHLZqze3BnnyD8o4A9qqmvk80xXtqvLF6R/q56WGp8qu92Yfir/kGW/8A19J/6A9cwDXTeKv+QZb5/wCfpf8A0B65nFclP4UdUN2en+F9W/tPTFWVi1xBhJCepHZvxA59wa3a8p0TU20rUo7jkxn5ZAO6nr+I4P4V6nHIksayIwZGAIIOQQehr6fAYj21O0t1ueZiaXs5XWzJKKKK9A5gooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFooooASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACs7U7nYvkqeWGW9h6fjV2aUQxNI3RRmuekkM0rO3UnJrzMyxXsaXKnqzehS55X6IYaaacaaa+TZ6aMPxUf8AiWwf9fSf+gvXNCul8U/8gy3/AOvpf/QHrmxXRT+FFQ3Y4da77wdqvn27WMrZkiG6Mnreven4E/kR6VwQq3Z3UljdxXUWN8bZHv6g+xGR+NdeFruhVUunX0Jr0vaQt1PXKKrWV3HfWcVzCcpIoYZ6j2PuDwas19XFqSutjxmmnZhRRRTEFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAC0UUUAJRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFVrqcwwkqpZzwoAySamUlCLk9kCTbsihqNx5svlqflQ8+5/8Arf41QCsWAAJJ6ADJP4VpQ6Yz/NMSM87Qcn8TWhFbxwjEaBfXHevn5YOvjKvtJ6L9PQ7VVhSjZamDPA8OzeAC2SBnnioDWprH+si+h/pWUTXm46iqFZ047Kx0UZucbsxPE/Omwf8AX0v/AKC9c2K6TxNzp0H/AF9L/wCgvXOVnT+BHRDdly1sbq7SVreF5BFguFGSAenHU9D0qIDBIPBHUGur8B/6++/3U/m1dReaRY3/ADPboz/3xw35jmvTo5fKvS9pF666M56mKVObi1ocz4S1PyZjYSn93IS0eT0buPxHP1HvXad65C68JTQMJrC43MhDKH4II6YI4zn2FdJp88lxaK80TRzDh1YEcjuM9j1/GvUwDq017GqrNbPujjxPLJ88HvuXKKKK9E5gooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAWiiigBKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAMjWvvw/Q/wBKySetautf6yH/AHW/pWOzV8jmv+9S+R6mF/hox/Ehzp0P/X0v/oLVztdD4gOdPi/6+F/9BaufFctP4Tqjudl4B/119/up/Nq7btXE+Af9fff7qfzau27V9Rlv+7r5nlYv+L9wtFFFegcwUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFAC0UUUAJRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAJUc86wrk8nsKSaYRA4wW9KznYuxYkkmuavX5FZbmkKfN6GpExaMEnk06mQ/6laea2pu8U2Q92Y2ucPB/ut/SsVmrY144eD/db+lYTNXymaf7zL5HqYX+Ev66mZr53afH/ANfCf+gtWFW5rRzYJ/13X+TViVyw2OlHY+AT++vv91P5tXbd64rwEf319/up/Nq7XvX1GW/7uvmeVi/4pT1S5ez0+SeMKWUrgHpywB/Q0WF/FfQeYhwR95SeQag8Rf8AIDn/AN5P/QxXLWVzJaTCSJsEdR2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2zAQTSgkKoyEwCDyRuYgjjdXrksSTRGORQyMCGVhkEHqCKrWGlWOlRNFp9lbWkbNuKW8SxqTjGcAdcAVtXouraN7IypVFC76nmXiPw34um017rV7y1vYLRWk2oRvC4w2AI1z8vPXtXZ+BNZOs+GLdpHL3Fv+4mJJJZlAwxz/AHlKt+NdMyhwQQCD2IyKoWOjaZpTSNp+n2toZceYYIVj34zjO0DOMnr61MMM4VOeL33uVKspQ5WvSxo0UUV1GBj3fhnSb67e5ubXdM+NzCRhnAwOAcdBVf8A4QvQSMfY2x/13f8AxrforGWHpSd3HU0VWolZM58+CfD562Tf9/n/AMaT/hB/D/8Az5N/3/k/+KroeaOan6tR/lD21TuzA/4QrQP+fJv+/wDJ/wDFUf8ACE+Hv+fA/wDf6T/4qugop/VqX8qD21TuzGi8LaHFgrp0Rx03gt/MmtWGGK3iEUMaog6KowB+FPpa0jTjH4UQ5N7sKKKKsQUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUALRRRQAlFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUUUUAFFFFABRRRQAUbR6CiigBaSiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBaKKKAEooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAWiiigBKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAFooooASiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBaKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA//9k=&#x27;;
+document.getElementById(&#x27;hLogo&#x27;).src = &#x27;data:image/jpeg;base64,&#x27; + LOGO_B64;
+&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+" width="100%" height="3200" style="border: none;"></iframe>
